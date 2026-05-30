@@ -1,4 +1,4 @@
-# CircleUp - CodeAlpha Project 2
+# CircleUp 
 
 CircleUp is a mini social media platform built for the Full Stack Development Task 2 requirement. It includes user registration/login, user profiles, posts, comments, likes, and follow/unfollow.
 
