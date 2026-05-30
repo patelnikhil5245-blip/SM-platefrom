@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CircleUp Social</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">C</span>
+      <div>
+        <h1>CircleUp</h1>
+        <p>Mini social media platform</p>
+      </div>
+    </div>
+    <div class="session" id="sessionArea"></div>
+  </header>
+
+  <main class="layout">
+    <aside class="panel auth-panel" id="authPanel">
+      <div class="tabs" role="tablist">
+        <button class="tab active" id="loginTab" type="button">Login</button>
+        <button class="tab" id="registerTab" type="button">Register</button>
+      </div>
+
+      <form id="loginForm" class="auth-form">
+        <label>
+          Username
+          <input name="username" value="aarav" autocomplete="username" required>
+        </label>
+        <label>
+          Password
+          <input name="password" value="password123" type="password" autocomplete="current-password" required>
+        </label>
+        <button class="primary" type="submit">Sign in</button>
+      </form>
+
+      <form id="registerForm" class="auth-form hidden">
+        <label>
+          Full name
+          <input name="name" placeholder="Your name" autocomplete="name" required>
+        </label>
+        <label>
+          Username
+          <input name="username" placeholder="letters, numbers, underscore" autocomplete="username" required>
+        </label>
+        <label>
+          Password
+          <input name="password" type="password" placeholder="minimum 6 characters" autocomplete="new-password" required>
+        </label>
+        <button class="primary" type="submit">Create account</button>
+      </form>
+      <p class="hint">Demo users: aarav, nisha, kabir. Password: password123</p>
+    </aside>
+
+    <section class="feed-column">
+      <form class="composer panel" id="postForm">
+        <div class="composer-head">
+          <div class="avatar" id="composerAvatar">?</div>
+          <textarea name="body" maxlength="280" placeholder="Share an update..." required></textarea>
+        </div>
+        <div class="composer-actions">
+          <span id="charCount">0 / 280</span>
+          <button class="primary" type="submit">Post</button>
+        </div>
+      </form>
+
+      <div class="status" id="status"></div>
+      <div class="feed" id="feed"></div>
+    </section>
+
+    <aside class="panel people-panel">
+      <h2>People</h2>
+      <div id="peopleList" class="people-list"></div>
+    </aside>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

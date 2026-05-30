@@ -1,0 +1,109 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Aarav Mehta",
+      "username": "aarav",
+      "bio": "Frontend learner building clean interfaces.",
+      "avatarColor": "#2563eb",
+      "passwordHash": "ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f",
+      "following": [
+        "u2",
+        "u3"
+      ]
+    },
+    {
+      "id": "u2",
+      "name": "Nisha Rao",
+      "username": "nisha",
+      "bio": "Sharing notes on JavaScript, design, and campus projects.",
+      "avatarColor": "#dc2626",
+      "passwordHash": "ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f",
+      "following": [
+        "u1"
+      ]
+    },
+    {
+      "id": "u3",
+      "name": "Kabir Shah",
+      "username": "kabir",
+      "bio": "Backend enthusiast. Coffee, APIs, repeat.",
+      "avatarColor": "#059669",
+      "passwordHash": "ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f",
+      "following": []
+    },
+    {
+      "id": "5c3fd59b-a76a-4ae4-94d9-ea501c0198fe",
+      "name": "Nikhil Kumar",
+      "username": "nikhilpatel2007abgmail",
+      "bio": "New here and ready to share updates.",
+      "avatarColor": "#059669",
+      "passwordHash": "cd5ea59a2a788e59e5a74760a49859ff9fa6ee19c80d5cdbcec534cedc5bfb89",
+      "following": []
+    }
+  ],
+  "posts": [
+    {
+      "id": "p1",
+      "userId": "u2",
+      "body": "Finished a responsive profile page today. Small progress still counts.",
+      "createdAt": "2026-05-15T05:20:00.000Z"
+    },
+    {
+      "id": "p2",
+      "userId": "u1",
+      "body": "Working on a mini social media app with posts, comments, likes, and follows.",
+      "createdAt": "2026-05-15T06:10:00.000Z"
+    },
+    {
+      "id": "2de8735b-4b0a-4ee6-a6de-c99d2b1c94cf",
+      "userId": "u1",
+      "body": "dfdfdf",
+      "createdAt": "2026-05-15T18:51:17.803Z"
+    },
+    {
+      "id": "efa5b312-ec6b-4ede-96c1-db1901f9a2cb",
+      "userId": "5c3fd59b-a76a-4ae4-94d9-ea501c0198fe",
+      "body": "fkdfkjsdfkjskf",
+      "createdAt": "2026-05-15T18:51:49.410Z"
+    }
+  ],
+  "likes": [
+    {
+      "id": "l1",
+      "postId": "p1",
+      "userId": "u1",
+      "createdAt": "2026-05-15T05:30:00.000Z"
+    },
+    {
+      "id": "l2",
+      "postId": "p2",
+      "userId": "u2",
+      "createdAt": "2026-05-15T06:12:00.000Z"
+    },
+    {
+      "id": "l3",
+      "postId": "p2",
+      "userId": "u3",
+      "createdAt": "2026-05-15T06:14:00.000Z"
+    },
+    {
+      "id": "6100ba17-f28d-4e9f-92b2-8b66c50d761b",
+      "postId": "2de8735b-4b0a-4ee6-a6de-c99d2b1c94cf",
+      "userId": "u1",
+      "createdAt": "2026-05-15T18:51:22.956Z"
+    }
+  ],
+  "comments": [
+    {
+      "id": "c1",
+      "postId": "p1",
+      "userId": "u1",
+      "body": "Looks great. The spacing is very neat.",
+      "createdAt": "2026-05-15T05:45:00.000Z"
+    }
+  ],
+  "sessions": {
+    "6ae30d49-1c28-49b9-9996-d5c5df57fba5": "5c3fd59b-a76a-4ae4-94d9-ea501c0198fe"
+  }
+}

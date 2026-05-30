@@ -1,0 +1,17 @@
+{
+  "name": "codealpha-project-2-social-media-platform",
+  "version": "1.0.0",
+  "description": "Mini social media platform with user profiles, posts, comments, likes, and follow/unfollow.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "social-media",
+    "full-stack",
+    "nodejs",
+    "javascript"
+  ],
+  "author": "",
+  "license": "MIT"
+}
